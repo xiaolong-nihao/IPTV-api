@@ -481,6 +481,7 @@ Now新闻,https://cdn.qd.je/163189/now
 Now财经,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
 Now爆谷,https://php.946985.filegear-sg.me/iptv/jacktv.php?id=h7kw14
 Now爆谷,https://play-drm.aliiptv.com/live/nowbg.m3u8?verify=1790055832-Y8ZYICFqsQ3Kvnu2SwVTWsnvUtFlA3HHerwrPZAS_rM
+Now爆谷,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 Now星影,https://php.946985.filegear-sg.me/iptv/jacktv.php?id=07jkor
 Now星影,https://play-drm.aliiptv.com/live/bgxynow.m3u8?verify=1790055861-9jpKIfK6rAZvcuQIcII-WQCNsiPE0OUX9MvcCZdqELI
 Now星影,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
@@ -566,20 +567,28 @@ ViuTV6,https://cdn.qd.je/163189.php?id=viu
 澳门卫星,http://jp.magicluweibo1.hz.cz:2082/proxy?url=https://cdn.qd.je/163189/as
 
 台湾频道,#genre#
+台视,https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
+中视,https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
 华视,https://tv.media4u.top:443/live/media4u/media4u/983059
 华视,https://tv.media4u.top:443/live/media4u/media4u/541072
+华视,https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
 民视,https://cdn12.178.indevs.in/163189/msyj
+民视,https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
 公视,https://cdn12.178.indevs.in/163189/2973b910e7719c08
 公视,https://cdn.qd.je/163189/gsxj
 公视,https://cdn12.178.indevs.in/163189/gsxj
+公视,https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 台视新闻,https://tv.media4u.top:443/live/media4u/media4u/864155
 中视新闻,http://4gtv.cnlive.club/channel/7e6461d6/index.m3u8?q=1782639885837
 中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
+中视新闻,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 华视新闻,http://4gtv.cnlive.club/channel/n692bc32c/index.m3u8?q=1782639885837
 华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
+华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 民视新闻,http://4gtv.cnlive.club/channel/nca14742/index.m3u8?q=1782639885837
 民视新闻,https://hb.msbot.dpdns.org/?id=ftv-news
 民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
+民视新闻,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 三立新闻,https://www.goodiptv.club/douyu/5692901
 三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 三立新闻,https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
@@ -592,10 +601,13 @@ TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 东森新闻,http://4gtv.cnlive.club/channel/n5ca63a3a/index.m3u8?q=1782639885837
 东森新闻,https://hb.msbot.dpdns.org/?id=ebc-news
 东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 中天新闻,http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837
 中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 中天新闻,http://flv3948069e.live.126.net/live/dabadqdszbtest78612.flv
 寰宇新闻,http://4gtv.cnlive.club/channel/n4da4274/index.m3u8?q=1782639885837
+寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
+年代新闻,https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
 纬来体育台,https://cdn.qd.je/163189/wlty
 纬来体育台,https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8
 纬来体育台,https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8
@@ -620,6 +632,7 @@ tvN,https://linearjitp-playback.astro.com.my/dash-wv/linear/2406/default_ott.mpd
 Animax,https://naori-test.netgenx.site/pxx.php?shk_cid=bs15
 Animax,https://stream1.freetv.fun/animax-1.m3u8
 Animax,https://tglmp01.akamaized.net/out/v1/de55fad9216e4fe7ad8d2eed456ba1ec/manifest.mpd
+美食星球,https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
 德国之声,https://hb.msbot.dpdns.org/?id=dw
 Now星影,https://php.946985.filegear-sg.me/iptv/jacktv.php?id=07jkor
 Now星影,https://play-drm.aliiptv.com/live/bgxynow.m3u8?verify=1790055861-9jpKIfK6rAZvcuQIcII-WQCNsiPE0OUX9MvcCZdqELI
@@ -4694,4 +4707,4 @@ tvN Movies,https://linearjitp-playback.astro.com.my/dash-wv/linear/2406/default_
 MY,https://stream.rcs.revma.com/hc3unrtbv4uvv/5_2nil8rpupjuw02/playlist.m3u8
 
 🕘️更新时间,#genre#
-2026-12-16 09:08:21,https://live.chinacert.cftest5.cn/cnmg/live/608807420
+2026-12-17 00:11:55,https://live.chinacert.cftest5.cn/cnmg/live/608807420
